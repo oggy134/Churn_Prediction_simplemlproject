@@ -1,0 +1,20 @@
+
+A--->(Cleaning)
+   1--> Successfully removed customer id
+   2--> no missing vaulues in dataset
+   3--> missing values (" ") in TotalCharges column which replaced by 0
+   4--> class imbalance identified in the target   
+
+
+B--->(Analysis)
+   1--> Histogram shows Distribution of columns(numerical) including mean median
+   2--> Box plot is used to identifiey outlier in numerical columns
+   3--> Heatmap is used to get corelation on numerical columns
+   4--> object_cols is created to store categoriacal + SeniorCitizen columns
+   5--> count plot is used on object_cols to get ratio of categories
+   note: seems large imbalance  in target column
+
+
+C--->(Preprocessing)
+
+D--->(model creation and save using pickle)
